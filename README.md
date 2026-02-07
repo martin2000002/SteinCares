@@ -218,32 +218,25 @@ El diagnóstico se ejecutará mediante un enfoque **multi-método** que combina 
 
 #### 4.2.2. Dimensiones a evaluar
 
-```mermaid
-mindmap
-  root((MAPA DE COMPETENCIAS KAE))
-    **TÉCNICO-COMERCIAL**
-      Conocimiento de mercado farmacéutico
-      Gestión comercial con distribuidores
-      Lectura financiera de cuentas
-      Gestión de sell-in / sell-out
-      Negociación comercial
-      Conocimiento clínico-científico
-    **ESTRATÉGICO**
-      Pensamiento estratégico
-      Análisis de negocio
-      Visión competitiva
-      Account planning
-      Toma de decisiones basada en datos
-      Mapeo de stakeholders
-      Gestión de cuentas complejas
-    **PERSONAL-RELACIONAL**
-      Comunicación de alto impacto
-      Influencia sin autoridad formal
-      Gestión emocional
-      Receptividad al feedback
-      Adaptabilidad al cambio
-      Liderazgo personal
-      Autogestión y organización
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                    MAPA DE COMPETENCIAS KAE                         │
+├──────────────────────┬──────────────────────┬───────────────────────┤
+│   TÉCNICO-COMERCIAL  │    ESTRATÉGICO       │   PERSONAL-RELACIONAL │
+├──────────────────────┼──────────────────────┼───────────────────────┤
+│ • Conocimiento de    │ • Pensamiento        │ • Comunicación de     │
+│   mercado farmacéut. │   estratégico        │   alto impacto        │
+│ • Gestión comercial  │ • Análisis de        │ • Influencia sin      │
+│   con distribuidores │   negocio            │   autoridad formal    │
+│ • Lectura financiera │ • Visión competitiva │ • Gestión emocional   │
+│   de cuentas         │ • Account planning   │ • Receptividad al     │
+│ • Gestión de sell-in │ • Toma de decisiones │   feedback            │
+│   / sell-out         │   basada en datos    │ • Adaptabilidad al    │
+│ • Negociación        │ • Mapeo de           │   cambio              │
+│   comercial          │   stakeholders       │ • Liderazgo personal  │
+│ • Conocimiento       │ • Gestión de         │ • Autogestión y       │
+│   clínico-científico │   cuentas complejas  │   organización        │
+└──────────────────────┴──────────────────────┴───────────────────────┘
 ```
 
 #### 4.2.3. Escala de evaluación
@@ -287,26 +280,34 @@ Tras el análisis del contexto organizacional, las estrategias corporativas de S
 
 ### 5.1. Las 5 Habilidades Críticas
 
-```mermaid
-flowchart TD
-    HC1["⭐ HC-1\nVISIÓN ESTRATÉGICA Y\nANÁLISIS COMERCIAL"]
-    HC2["⭐ HC-2\nTOMA DE DECISIONES\nBASADA EN DATOS"]
-    HC3["⭐ HC-3\nNEGOCIACIÓN E\nINFLUENCIA ESTRATÉGICA"]
-    HC4["⭐ HC-4\nGESTIÓN EMOCIONAL Y\nADAPTACIÓN AL CAMBIO"]
-    HC5["⭐ HC-5\nCOMUNICACIÓN DE ALTO IMPACTO\nE INFLUENCIA SIN AUTORIDAD"]
-
-    HC1 --> HC2
-    HC1 --> HC3
-    HC1 --> HC4
-    HC2 --> HC4
-    HC3 --> HC4
-    HC4 --> HC5
-
-    style HC1 fill:#1a73e8,color:#fff,stroke:#1a73e8
-    style HC2 fill:#4285f4,color:#fff,stroke:#4285f4
-    style HC3 fill:#4285f4,color:#fff,stroke:#4285f4
-    style HC4 fill:#fbbc04,color:#333,stroke:#fbbc04
-    style HC5 fill:#34a853,color:#fff,stroke:#34a853
+```
+                    ┌──────────────────────────────┐
+                    │   VISIÓN ESTRATÉGICA Y        │
+                    │   ANÁLISIS COMERCIAL          │
+                    │         ⭐ HC-1               │
+                    └──────────┬───────────────────┘
+                               │
+              ┌────────────────┼────────────────┐
+              │                │                │
+   ┌──────────▼─────────┐     │     ┌──────────▼──────────┐
+   │  TOMA DE DECISIONES │     │     │ NEGOCIACIÓN E       │
+   │  BASADA EN DATOS    │     │     │ INFLUENCIA          │
+   │       ⭐ HC-2       │     │     │ ESTRATÉGICA         │
+   └──────────┬──────────┘     │     │      ⭐ HC-3        │
+              │                │     └──────────┬──────────┘
+              │         ┌──────▼──────┐         │
+              │         │ GESTIÓN     │         │
+              └────────►│ EMOCIONAL Y │◄────────┘
+                        │ ADAPTACIÓN  │
+                        │ AL CAMBIO   │
+                        │   ⭐ HC-4   │
+                        └──────┬──────┘
+                               │
+                    ┌──────────▼───────────────────┐
+                    │ COMUNICACIÓN DE ALTO IMPACTO  │
+                    │ E INFLUENCIA SIN AUTORIDAD    │
+                    │          ⭐ HC-5              │
+                    └──────────────────────────────┘
 ```
 
 ### 5.2. Detalle de cada habilidad crítica
@@ -369,36 +370,26 @@ flowchart TD
 
 ### 6.1. Vista panorámica
 
-```mermaid
-flowchart LR
-    F0["🔍 FASE 0\nDiagnóstico\n4-6 sem."]
-    M1["📘 MÓDULO 1\nFundamentos Estratégicos\ny Mindset de Cuenta Clave\nTRIMESTRE 1 - 12 semanas"]
-    R1["🔄 Refuerzo\n1→2\n2 sem."]
-    M2["📗 MÓDULO 2\nGestión Avanzada de\nCuentas y Análisis\nde Negocio\nTRIMESTRE 2 - 12 semanas"]
-    R2["🔄 Refuerzo\n2→3\n2 sem."]
-    M3["📙 MÓDULO 3\nNegociación Estratégica,\nInfluencia y\nRelacionamiento\nTRIMESTRE 3 - 12 semanas"]
-    R3["🔄 Refuerzo\n3→4\n2 sem."]
-    M4["📕 MÓDULO 4\nIntegración, Liderazgo\nPersonal y Consolidación\ndel Rol KAE\nTRIMESTRE 4 - 12 semanas"]
-    CI["🎓 Graduación\ny\nCertificación"]
-
-    F0 --> M1 --> R1 --> M2 --> R2 --> M3 --> R3 --> M4 --> CI
-
-    style F0 fill:#9e9e9e,color:#fff,stroke:#757575
-    style M1 fill:#1565c0,color:#fff,stroke:#0d47a1
-    style R1 fill:#e3f2fd,color:#1565c0,stroke:#90caf9
-    style M2 fill:#2e7d32,color:#fff,stroke:#1b5e20
-    style R2 fill:#e8f5e9,color:#2e7d32,stroke:#a5d6a7
-    style M3 fill:#e65100,color:#fff,stroke:#bf360c
-    style R3 fill:#fff3e0,color:#e65100,stroke:#ffcc80
-    style M4 fill:#6a1b9a,color:#fff,stroke:#4a148c
-    style CI fill:#ffd600,color:#333,stroke:#f9a825
 ```
+ FASE 0          MÓDULO 1           R1        MÓDULO 2           R2        MÓDULO 3           R3        MÓDULO 4         CIERRE
+┌──────┐  ┌─────────────────┐  ┌────────┐  ┌─────────────────┐  ┌────────┐  ┌─────────────────┐  ┌────────┐  ┌─────────────────┐  ┌──────┐
+│Diag- │  │  FUNDAMENTOS    │  │Refuer- │  │ GESTIÓN         │  │Refuer- │  │ NEGOCIACIÓN     │  │Refuer- │  │ INTEGRACIÓN     │  │Grad- │
+│nósti-│→ │  ESTRATÉGICOS   │→ │zo 1→2  │→ │ AVANZADA DE     │→ │zo 2→3  │→ │ ESTRATÉGICA,    │→ │zo 3→4  │→ │ LIDERAZGO       │→ │uación│
+│co    │  │  Y MINDSET DE   │  │        │  │ CUENTAS Y       │  │        │  │ INFLUENCIA Y    │  │        │  │ PERSONAL Y      │  │  y   │
+│      │  │  CUENTA CLAVE   │  │        │  │ ANÁLISIS DE     │  │        │  │ RELACIONAMIENTO │  │        │  │ CONSOLIDACIÓN   │  │Certi-│
+│      │  │                 │  │        │  │ NEGOCIO         │  │        │  │                 │  │        │  │ DEL ROL KAE     │  │fica- │
+│4-6   │  │   TRIMESTRE 1   │  │2 sem.  │  │   TRIMESTRE 2   │  │2 sem.  │  │   TRIMESTRE 3   │  │2 sem.  │  │   TRIMESTRE 4   │  │ción  │
+│sem.  │  │   (12 semanas)  │  │        │  │   (12 semanas)  │  │        │  │   (12 semanas)  │  │        │  │   (12 semanas)  │  │      │
+└──────┘  └─────────────────┘  └────────┘  └─────────────────┘  └────────┘  └─────────────────┘  └────────┘  └─────────────────┘  └──────┘
 
-**Ejes transversales durante todo el programa:**
-- 🔁 **HC-4** — Gestión Emocional y Adaptabilidad al Cambio
-- 🧠 **Coaching Ejecutivo Individual**
-- 🏥 **Acompañamiento en Campo (Field Coaching)**
-- 🔄 **Gestión del Cambio Organizacional**
+  HC-4 (Gestión Emocional y Adaptabilidad al Cambio) ──── EJE TRANSVERSAL DURANTE TODO EL PROGRAMA ────────────────────────────────────►
+
+  COACHING EJECUTIVO INDIVIDUAL ──────────────────────────────────────────────────────────────────────────────────────────────────────────►
+
+  ACOMPAÑAMIENTO EN CAMPO (FIELD COACHING) ───────────────────────────────────────────────────────────────────────────────────────────────►
+
+  GESTIÓN DEL CAMBIO ORGANIZACIONAL ──────────────────────────────────────────────────────────────────────────────────────────────────────►
+```
 
 ### 6.2. Estructura de cada módulo trimestral
 
@@ -721,21 +712,38 @@ Cada participante presentará un **Business Review Integral** de su gestión dur
 
 Se utilizará un modelo adaptado que integra elementos de **ADKAR** (Prosci), **Kotter** y **psicología del cambio de identidad profesional**:
 
-```mermaid
-flowchart TD
-    subgraph cambio ["MODELO DE GESTIÓN DEL CAMBIO — KAE STEINCARES"]
-        direction TB
-        F1["🟡 FASE 1: CONCIENCIA Y DESEO\n― Módulo 1 ―\n\n• Comprender el POR QUÉ del cambio\n• Conectar el cambio con beneficio personal\n• Validar la experiencia previa como fundamento\n• Crear un espacio emocionalmente seguro"]
-        F2["🔵 FASE 2: CONOCIMIENTO Y CAPACIDAD\n― Módulos 2 y 3 ―\n\n• Desarrollar habilidades nuevas de forma progresiva\n• Practicar en entornos seguros antes del campo real\n• Celebrar pequeños avances - quick wins\n• Normalizar la incomodidad del aprendizaje"]
-        F3["🟢 FASE 3: REFUERZO Y CONSOLIDACIÓN\n― Módulo 4 y post-programa ―\n\n• Consolidar la nueva identidad profesional como KAE\n• Integrar hábitos y rutinas sostenibles\n• Construir comunidad de práctica entre KAEs\n• Celebrar la transformación y proyectar el futuro"]
-
-        F1 ==> F2 ==> F3
-    end
-
-    style F1 fill:#fff8e1,color:#333,stroke:#f9a825
-    style F2 fill:#e3f2fd,color:#333,stroke:#1565c0
-    style F3 fill:#e8f5e9,color:#333,stroke:#2e7d32
-    style cambio fill:#fafafa,color:#333,stroke:#424242
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                MODELO DE GESTIÓN DEL CAMBIO — KAE STEINCARES               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  FASE 1: CONCIENCIA Y DESEO (Módulo 1)                                     │
+│  ┌───────────────────────────────────────────────────────────────┐          │
+│  │ • Comprender el POR QUÉ del cambio                           │          │
+│  │ • Conectar el cambio con beneficio personal                   │          │
+│  │ • Validar la experiencia previa como fundamento               │          │
+│  │ • Crear un espacio emocionalmente seguro                      │          │
+│  └───────────────────────────────────────────────────────────────┘          │
+│                               │                                             │
+│                               ▼                                             │
+│  FASE 2: CONOCIMIENTO Y CAPACIDAD (Módulos 2 y 3)                         │
+│  ┌───────────────────────────────────────────────────────────────┐          │
+│  │ • Desarrollar las habilidades nuevas de forma progresiva      │          │
+│  │ • Practicar en entornos seguros antes del campo real          │          │
+│  │ • Celebrar pequeños avances ("quick wins")                    │          │
+│  │ • Normalizar la incomodidad del aprendizaje                   │          │
+│  └───────────────────────────────────────────────────────────────┘          │
+│                               │                                             │
+│                               ▼                                             │
+│  FASE 3: REFUERZO Y CONSOLIDACIÓN (Módulo 4 y post-programa)              │
+│  ┌───────────────────────────────────────────────────────────────┐          │
+│  │ • Consolidar la nueva identidad profesional como KAE          │          │
+│  │ • Integrar hábitos y rutinas sostenibles                      │          │
+│  │ • Construir comunidad de práctica entre KAEs                  │          │
+│  │ • Celebrar la transformación y proyectar el futuro            │          │
+│  └───────────────────────────────────────────────────────────────┘          │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### 14.2. Estrategias específicas para gestionar la sensibilidad del cambio de rol
@@ -863,43 +871,38 @@ flowchart TD
 
 El dashboard de seguimiento incluirá las siguientes vistas:
 
-```mermaid
-flowchart TD
-    subgraph DASH ["📋 DASHBOARD DE SEGUIMIENTO — PROGRAMA KAE STEINCARES"]
-        direction TB
-        subgraph V1 ["📊 VISTA 1: AVANCE GENERAL DEL PROGRAMA"]
-            V1A["Progreso por módulo\n% completado"]
-            V1B["Asistencia\nacumulada"]
-            V1C["NPS del\nprograma"]
-            V1D["Alertas: participantes\nen riesgo"]
-        end
-        subgraph V2 ["📈 VISTA 2: DESARROLLO DE COMPETENCIAS"]
-            V2A["Radar grupal: nivel\npromedio por competencia"]
-            V2B["Evolución temporal\nlínea de tendencia"]
-            V2C["Heat map: competencias\ncon mayor/menor avance"]
-            V2D["Top performers y participantes\nque necesitan refuerzo"]
-        end
-        subgraph V3 ["💰 VISTA 3: IMPACTO EN NEGOCIO"]
-            V3A["Revenue por cuenta\nvs. año anterior"]
-            V3B["Share of market\nen cuentas clave"]
-            V3C["Sell-out rate\npor territorio"]
-            V3D["Penetración\nde portafolio"]
-            V3E["Correlación: competencias\nvs. resultados comerciales"]
-        end
-        subgraph V4 ["👤 VISTA 4: SEGUIMIENTO INDIVIDUAL"]
-            V4A["Perfil de competencias\nindividual - radar"]
-            V4B["Avance\nen IDP"]
-            V4C["KPIs comerciales\nindividuales"]
-            V4D["Cumplimiento de\nAccount Plan"]
-            V4E["Notas de coaching\nsolo consultor - confidencial"]
-        end
-    end
-
-    style V1 fill:#e3f2fd,color:#333,stroke:#90caf9
-    style V2 fill:#e8f5e9,color:#333,stroke:#a5d6a7
-    style V3 fill:#fff8e1,color:#333,stroke:#ffe082
-    style V4 fill:#fce4ec,color:#333,stroke:#f48fb1
-    style DASH fill:#fafafa,color:#333,stroke:#616161
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│           DASHBOARD DE SEGUIMIENTO — PROGRAMA KAE STEINCARES        │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                     │
+│  📊 VISTA 1: AVANCE GENERAL DEL PROGRAMA                           │
+│  ├── Progreso por módulo (% completado)                            │
+│  ├── Asistencia acumulada                                          │
+│  ├── NPS del programa                                              │
+│  └── Alertas (participantes en riesgo)                             │
+│                                                                     │
+│  📈 VISTA 2: DESARROLLO DE COMPETENCIAS                            │
+│  ├── Radar grupal: nivel promedio por competencia                  │
+│  ├── Evolución temporal (línea de tendencia)                       │
+│  ├── Heat map: competencias con mayor/menor avance                 │
+│  └── Top performers y participantes que necesitan refuerzo          │
+│                                                                     │
+│  💰 VISTA 3: IMPACTO EN NEGOCIO                                    │
+│  ├── Revenue por cuenta (comparativo vs. año anterior)             │
+│  ├── Share of market en cuentas clave                              │
+│  ├── Sell-out rate por territorio                                  │
+│  ├── Penetración de portafolio                                     │
+│  └── Correlación: avance en competencias vs. resultados comerciales │
+│                                                                     │
+│  👤 VISTA 4: SEGUIMIENTO INDIVIDUAL                                │
+│  ├── Perfil de competencias individual (radar)                     │
+│  ├── Avance en IDP                                                 │
+│  ├── KPIs comerciales individuales                                 │
+│  ├── Cumplimiento de Account Plan                                  │
+│  └── Notas de coaching (solo consultor, confidencial)              │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -940,27 +943,55 @@ flowchart TD
 
 El framework de Account Planning será una herramienta institucional que permanecerá en Steincares después del programa. Su estructura incluye:
 
-```mermaid
-flowchart TD
-    subgraph AP ["📋 ACCOUNT PLAN — STEINCARES KAE FRAMEWORK"]
-        direction TB
-        S1["📌 SECCIÓN 1: PERFIL DE LA CUENTA\n\n• Datos generales: nombre, tipo, ubicación, tamaño\n• Clasificación A / B / C\n• Revenue actual y potencial\n• Productos activos vs. portafolio completo\n• Share of wallet actual\n• Historia de la relación"]
-        S2["🔍 SECCIÓN 2: ANÁLISIS ESTRATÉGICO\n\n• FODA de la cuenta\n• Tendencias del entorno: regulatorio, competitivo, financiero\n• Necesidades identificadas: clínicas, operativas, financieras\n• Ciclo de compra y presupuesto\n• Posición competitiva vs. competidores en la cuenta"]
-        S3["👥 SECCIÓN 3: MAPA DE STAKEHOLDERS\n\n• Organigrama de decisión\n• Matriz poder/interés por stakeholder\n• Nivel de relación actual 1-5 por stakeholder\n• Estrategia de relacionamiento por stakeholder\n• Plan de cobertura y frecuencia"]
-        S4["💰 SECCIÓN 4: ANÁLISIS FINANCIERO\n\n• Revenue por producto / línea terapéutica\n• Análisis sell-in / sell-out / rotación\n• Margen y rentabilidad estimada\n• Comparativo vs. periodo anterior\n• Oportunidades de crecimiento cuantificadas"]
-        S5["🎯 SECCIÓN 5: ESTRATEGIA Y PLAN DE ACCIÓN\n\n• Objetivos SMART para el ciclo\n• Estrategias por producto / línea terapéutica\n• Plan de gestión de distribuidores vinculados\n• Iniciativas de sell-out planificadas\n• Calendar de acciones - Gantt simplificado\n• Recursos requeridos"]
-        S6["📊 SECCIÓN 6: SEGUIMIENTO Y RESULTADOS\n\n• KPIs de la cuenta - dashboard\n• Registro de avance mensual\n• Lecciones aprendidas\n• Ajustes al plan"]
-
-        S1 --> S2 --> S3 --> S4 --> S5 --> S6
-    end
-
-    style S1 fill:#e3f2fd,color:#333,stroke:#90caf9
-    style S2 fill:#e8f5e9,color:#333,stroke:#a5d6a7
-    style S3 fill:#fff3e0,color:#333,stroke:#ffcc80
-    style S4 fill:#fce4ec,color:#333,stroke:#f48fb1
-    style S5 fill:#ede7f6,color:#333,stroke:#b39ddb
-    style S6 fill:#e0f2f1,color:#333,stroke:#80cbc4
-    style AP fill:#fafafa,color:#333,stroke:#424242
+```
+╔══════════════════════════════════════════════════════════════════════╗
+║              ACCOUNT PLAN — STEINCARES KAE FRAMEWORK                ║
+╠══════════════════════════════════════════════════════════════════════╣
+║                                                                      ║
+║  SECCIÓN 1: PERFIL DE LA CUENTA                                     ║
+║  ├── Datos generales (nombre, tipo, ubicación, tamaño)              ║
+║  ├── Clasificación (A / B / C)                                      ║
+║  ├── Revenue actual y potencial                                      ║
+║  ├── Productos activos vs. portafolio completo                      ║
+║  ├── Share of wallet actual                                          ║
+║  └── Historia de la relación                                         ║
+║                                                                      ║
+║  SECCIÓN 2: ANÁLISIS ESTRATÉGICO                                    ║
+║  ├── FODA de la cuenta                                              ║
+║  ├── Tendencias del entorno (regulatorio, competitivo, financiero)  ║
+║  ├── Necesidades identificadas (clínicas, operativas, financieras)  ║
+║  ├── Ciclo de compra y presupuesto                                  ║
+║  └── Posición competitiva (vs. competidores en la cuenta)           ║
+║                                                                      ║
+║  SECCIÓN 3: MAPA DE STAKEHOLDERS                                   ║
+║  ├── Organigrama de decisión                                        ║
+║  ├── Matriz poder/interés por stakeholder                           ║
+║  ├── Nivel de relación actual (1-5) por stakeholder                 ║
+║  ├── Estrategia de relacionamiento por stakeholder                  ║
+║  └── Plan de cobertura y frecuencia                                 ║
+║                                                                      ║
+║  SECCIÓN 4: ANÁLISIS FINANCIERO DE LA CUENTA                       ║
+║  ├── Revenue por producto / línea terapéutica                       ║
+║  ├── Análisis sell-in / sell-out / rotación                         ║
+║  ├── Margen y rentabilidad estimada                                 ║
+║  ├── Comparativo vs. periodo anterior                               ║
+║  └── Oportunidades de crecimiento cuantificadas                     ║
+║                                                                      ║
+║  SECCIÓN 5: ESTRATEGIA Y PLAN DE ACCIÓN                            ║
+║  ├── Objetivos SMART para el ciclo                                  ║
+║  ├── Estrategias por producto / línea terapéutica                   ║
+║  ├── Plan de gestión de distribuidores vinculados                   ║
+║  ├── Iniciativas de sell-out planificadas                           ║
+║  ├── Calendar de acciones (Gantt simplificado)                      ║
+║  └── Recursos requeridos                                            ║
+║                                                                      ║
+║  SECCIÓN 6: SEGUIMIENTO Y RESULTADOS                               ║
+║  ├── KPIs de la cuenta (dashboard)                                  ║
+║  ├── Registro de avance mensual                                     ║
+║  ├── Lecciones aprendidas                                           ║
+║  └── Ajustes al plan                                                ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
 ```
 
 ---
@@ -1006,47 +1037,64 @@ El modelo de evaluación de desempeño está diseñado específicamente para el 
 
 Cada participante tendrá un Plan Individual de Desarrollo (IDP) que será un documento vivo, actualizado trimestralmente:
 
-```mermaid
-flowchart TD
-    subgraph IDP ["📄 PLAN INDIVIDUAL DE DESARROLLO - IDP — KAE STEINCARES"]
-        direction TB
-        DATOS["👤 DATOS DEL PARTICIPANTE\nNombre | Territorio | Fecha inicio | Versión IDP"]
-
-        subgraph RADAR ["📊 PERFIL DE COMPETENCIAS - RADAR"]
-            direction LR
-            HC1R["HC-1: Visión Estratégica"]
-            HC2R["HC-2: Toma de Decisiones"]
-            HC3R["HC-3: Negociación"]
-            HC4R["HC-4: Gestión Emocional"]
-            HC5R["HC-5: Comunicación"]
-        end
-
-        FORT["💪 FORTALEZAS ANCLA - Top 3\n1. _____________\n2. _____________\n3. _____________"]
-
-        BRECH["🎯 BRECHAS PRIORITARIAS - Top 3\n1. _____________ → Plan: _____\n2. _____________ → Plan: _____\n3. _____________ → Plan: _____"]
-
-        subgraph OBJ ["📅 OBJETIVOS DE DESARROLLO POR TRIMESTRE"]
-            T1["T1: Objetivo | Acción clave | Evidencia"]
-            T2["T2: Objetivo | Acción clave | Evidencia"]
-            T3["T3: Objetivo | Acción clave | Evidencia"]
-            T4["T4: Objetivo | Acción clave | Evidencia"]
-        end
-
-        REG["📝 REGISTRO DE AVANCE\nFecha | Observación | Siguiente paso"]
-
-        COMP["✍️ COMPROMISOS\nParticipante: Firma + Fecha\nEmpresa - Jefe directo: Firma + Fecha"]
-
-        DATOS --> RADAR --> FORT --> BRECH --> OBJ --> REG --> COMP
-    end
-
-    style DATOS fill:#e3f2fd,color:#333,stroke:#90caf9
-    style RADAR fill:#fff8e1,color:#333,stroke:#ffe082
-    style FORT fill:#e8f5e9,color:#333,stroke:#a5d6a7
-    style BRECH fill:#fce4ec,color:#333,stroke:#f48fb1
-    style OBJ fill:#ede7f6,color:#333,stroke:#b39ddb
-    style REG fill:#e0f2f1,color:#333,stroke:#80cbc4
-    style COMP fill:#fff3e0,color:#333,stroke:#ffcc80
-    style IDP fill:#fafafa,color:#333,stroke:#424242
+```
+╔════════════════════════════════════════════════════════════════════════╗
+║     PLAN INDIVIDUAL DE DESARROLLO (IDP) — KAE STEINCARES              ║
+╠════════════════════════════════════════════════════════════════════════╣
+║                                                                        ║
+║  DATOS DEL PARTICIPANTE                                               ║
+║  Nombre: ________________  Territorio: ________________               ║
+║  Fecha inicio programa: ________  Versión IDP: ____                   ║
+║                                                                        ║
+║  PERFIL DE COMPETENCIAS (RADAR)                                       ║
+║                                                                        ║
+║           Visión Estratégica (HC-1)                                    ║
+║                    5                                                   ║
+║                    |                                                   ║
+║  Comunicación   4--+--3   Toma de Decisiones                         ║
+║  de Alto       /   |   \   Basada en Datos                           ║
+║  Impacto    3--+---2---+--2  (HC-2)                                  ║
+║  (HC-5)       \   |   /                                               ║
+║                2--+--3                                                 ║
+║                    |                                                   ║
+║           Gestión Emocional (HC-4)                                    ║
+║                                                                        ║
+║          ── Nivel actual    ─ ─ Nivel objetivo (12 meses)             ║
+║                                                                        ║
+║  FORTALEZAS ANCLA (Top 3)                                             ║
+║  1. _______________________________________________                   ║
+║  2. _______________________________________________                   ║
+║  3. _______________________________________________                   ║
+║                                                                        ║
+║  BRECHAS PRIORITARIAS (Top 3)                                         ║
+║  1. _______________________________________________ → Plan: ______    ║
+║  2. _______________________________________________ → Plan: ______    ║
+║  3. _______________________________________________ → Plan: ______    ║
+║                                                                        ║
+║  OBJETIVOS DE DESARROLLO POR TRIMESTRE                                ║
+║  ┌─────────┬────────────────────────┬─────────────┬──────────────┐   ║
+║  │Trimestre│ Objetivo               │ Acción clave│ Evidencia    │   ║
+║  ├─────────┼────────────────────────┼─────────────┼──────────────┤   ║
+║  │ T1      │                        │             │              │   ║
+║  │ T2      │                        │             │              │   ║
+║  │ T3      │                        │             │              │   ║
+║  │ T4      │                        │             │              │   ║
+║  └─────────┴────────────────────────┴─────────────┴──────────────┘   ║
+║                                                                        ║
+║  REGISTRO DE AVANCE                                                    ║
+║  ┌─────────┬────────────────────────┬──────────────┐                 ║
+║  │ Fecha   │ Observación            │ Siguiente paso│                ║
+║  ├─────────┼────────────────────────┼──────────────┤                 ║
+║  │         │                        │              │                 ║
+║  └─────────┴────────────────────────┴──────────────┘                 ║
+║                                                                        ║
+║  COMPROMISOS DEL PARTICIPANTE                                         ║
+║  Firma: __________________  Fecha: ______________                     ║
+║                                                                        ║
+║  COMPROMISOS DE LA EMPRESA                                            ║
+║  Firma (jefe directo): ______________  Fecha: ____________            ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
 ```
 
 ### 21.2. Matriz de competencias — Vista integral
